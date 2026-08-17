@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_import_lifecycle",
+  "source_file": "01-Dataset_import.sas",
+  "source_blob_sha": "5b0ef6612a731fa06adf7ceed7f72c024b6aa252",
+  "source_commit": "27f2ea9cac28af0ea6500b002ab1b50b58b04a19",
+  "notes": "Builds the GVKEY/FYEAR panel (lag + union + PROC SORT NODUPKEY dedup) exactly as the author wrote it, using the author's own bundled sample datalines (A_input_00) already present in the script for offline testing. The only substitution: the final PROC SQL join to the live WRDS library compm.funda (Compustat annual fundamentals, subscription-gated) is satisfied with a small mock compm.funda table (autoexec.sas) covering a subset of the sample gvkey/fyear keys, so the join logic runs unmodified and shows both matched and unmatched (missing) rows."
+}

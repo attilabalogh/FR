@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T20:10:00Z",
+  "_captured_run_id": "r_28773f03d4b94550b63387f37da02fb2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote A_input_00 (38 rows, 2 columns).",
+    "NOTE: Wrote A_input_02 (76 rows, 2 columns).",
+    "NOTE: 31 duplicate observations were deleted.",
+    "NOTE: Wrote A_input_02 (45 rows, 2 columns).",
+    "NOTE: Table A_FR_00 created."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

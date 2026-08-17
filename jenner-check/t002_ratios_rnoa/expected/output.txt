@@ -1,0 +1,10 @@
+                    D_FR_00 - Financial ratios (RNOA, NBC, Leverage, Profit Margin, Market-to-Book)
+
+  Obs   gvkey  fyear  Return on Net Operating Assets (avg)  Return on Net Operating Assets (lag)  Net Borrowing Cost (avg)  Leverage  Profit Margin  Core Sales Profit Margin  Market-to-Book Ratio  Earnings Per Share (Basic) Excluding Extraordinary Items  Dividend Payout Ratio
+    1  001690   2009                                     .                                     .                         .         .              .                         .          3.5576779026                                                      2.65           0.2844500632
+    2  001690   2010                                     .                                     .                         .         .              .                         .          3.7412513256                                                       2.9           0.2732426304
+    3  011974   1997                                     .                                     .                         .         .              .                         .          1.7217854763                                                      1.35           0.2582417582
+    4  011974   1998                                     .                                     .                         .         .              .                         .          1.8852647504                                                      1.48           0.2475728155
+    5  029028   2009                                     .                                     .                         .         .              .                         .          5.5386311944                                                       4.1           0.3298033283
+    6  183920   2004                                     .                                     .                         .         .              .                         .          1.4683563748                                                       1.1           0.2945454545
+
