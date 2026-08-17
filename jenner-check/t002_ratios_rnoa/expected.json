@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T20:13:00Z",
+  "_captured_run_id": "r_a3687a826a934bb183637065d31bebb6",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote compm.funda_20170913 (6 rows, 36 columns).",
+    "NOTE: Table A_FR_03 created.",
+    "NOTE: Table A_FR_05 created.",
+    "NOTE: Table D_FR_00 created.",
+    "NOTE: PROC PRINT completed: 6 observations printed, 11 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": []}
+}

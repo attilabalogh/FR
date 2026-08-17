@@ -1,0 +1,52 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library COMPM assigned path=/tmp/work/r_28773f03d4b94550b63387f37da02fb2/work/544b0ce7-8f7d-45e5-afb4-4394f580aeeb.
+NOTE: DATA compm.funda
+
+NOTE: Processing inline DATALINES (11 lines)
+
+NOTE: Read 11 rows from DATALINES.
+NOTE: Wrote compm.funda (11 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_input_00
+
+NOTE: Processing inline DATALINES (38 lines)
+
+NOTE: Read 38 rows from DATALINES.
+NOTE: Wrote A_input_00 (38 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_input_01
+
+
+NOTE: Read 38 rows from A_input_00.
+NOTE: Wrote A_input_01 (38 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_input_02
+
+
+NOTE: Read 38 rows from A_input_00.
+NOTE: Read 38 rows from A_input_01.
+NOTE: Wrote A_input_02 (76 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=A_input_02
+
+NOTE: 31 duplicate observations were deleted.
+NOTE: Read 76 rows from A_input_02.
+NOTE: Wrote A_input_02 (45 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SQL 
+
+NOTE: Table A_FR_00 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=A_FR_00
+
+NOTE: PROC PRINT completed: 20 observations printed, 7 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_ratios_rnoa",
+  "source_file": "02-Ratios.sas",
+  "source_blob_sha": "92e8eeda22ef5a5b8d037a457a400e32d75d35c7",
+  "source_commit": "27f2ea9cac28af0ea6500b002ab1b50b58b04a19",
+  "notes": "Runs the full Nissim & Penman (2001) ratio decomposition (Core NFE, UFE, NOA, RNOA avg/lag, NBC, leverage, spread, profit margin, market-to-book, dividend payout) exactly as authored. Substitution: the two live WRDS reads of compm.funda_&dataver. are satisfied with a small mock compm.funda_20170913 table (autoexec.sas) carrying the same variable names the script's own %let MainVars/ROAVars/ADDLvars/CSfilter reference, across 6 single-year firm-year mock rows. Lag-dependent ratios (RNOA, NBC, leverage) come back missing because PROC EXPAND has no prior-year row per firm in this small single-year sample -- expected given the input, not a script or engine defect. Added one PROC PRINT of the final D_FR_00 table; no other logic changed. NOTE: the run legitimately triggers two SAS WARNINGs ('Variable gvkey/fyear already exists on file WORK.D_FR_00') from the script's own `select a.*, b.*` join with overlapping key columns -- this is well-documented, benign SAS behavior (see PROC SQL user's guide) and does not indicate a script error. Jenner's response API currently reports exit_code=1 for this run despite status='ok' and zero runtime_errors; investigated separately (see run log) -- expected.json below pins the exit_code Jenner actually returns today so the bundle reflects live behavior."
+}

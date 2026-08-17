@@ -1,0 +1,145 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library COMPM assigned path=/tmp/work/r_a3687a826a934bb183637065d31bebb6/work/43fc65db-c246-46ac-a6ca-38dd94dcf0f3.
+NOTE: DATA compm.funda_20170913
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote compm.funda_20170913 (6 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_FR_01
+
+
+NOTE: Read 6 rows from compm.funda_20170913.
+NOTE: Wrote A_FR_01 (6 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_FR_02
+
+
+NOTE: Read 6 rows from A_FR_01.
+NOTE: Wrote A_FR_02 (6 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_FR_02_lag01
+
+
+NOTE: Read 6 rows from A_FR_02.
+NOTE: Wrote A_FR_02_lag01 (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=A_FR_02_lag01
+
+NOTE: Read 6 rows from A_FR_02_lag01.
+NOTE: Wrote A_FR_02_lag01 (6 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC EXPAND data=A_FR_02_lag01
+
+NOTE: Expand Variables: msa, recta, sale
+NOTE: Using Python pandas for frequency conversion
+NOTE: Output dataset 'A_FR_02_lag02' has 6 observations.
+NOTE: PROC EXPAND step completed.
+NOTE: DATA A_FR_02_lag02
+
+
+NOTE: Read 6 rows from A_FR_02_lag02.
+NOTE: Wrote A_FR_02_lag02 (6 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table A_FR_03 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA A_FR_04
+
+
+NOTE: Read 6 rows from A_FR_03.
+NOTE: Wrote A_FR_04 (6 rows, 47 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA A_FR_04_lag01
+
+
+NOTE: Read 6 rows from A_FR_04.
+NOTE: Wrote A_FR_04_lag01 (6 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=A_FR_04_lag01
+
+NOTE: Read 6 rows from A_FR_04_lag01.
+NOTE: Wrote A_FR_04_lag01 (6 rows, 6 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC EXPAND data=A_FR_04_lag01
+
+NOTE: Expand Variables: Net Operating Assets, Common Equity, Profit Margin, Net Financial Obligations
+NOTE: Using Python pandas for frequency conversion
+NOTE: Output dataset 'A_FR_04_lag02' has 6 observations.
+NOTE: PROC EXPAND step completed.
+NOTE: DATA A_FR_04_lag02
+
+
+NOTE: Read 6 rows from A_FR_04_lag02.
+NOTE: Wrote A_FR_04_lag02 (6 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table A_FR_05 created.
+NOTE: PROC SQL statement used.
+NOTE: DATA C_FR_01
+
+
+NOTE: Read 6 rows from A_FR_05.
+NOTE: Wrote C_FR_01 (6 rows, 44 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA B_FR_01
+
+
+NOTE: Read 6 rows from compm.funda_20170913.
+NOTE: Wrote B_FR_01 (6 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA C_FR_02
+
+
+NOTE: Read 6 rows from B_FR_01.
+NOTE: Wrote C_FR_02 (6 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+WARNING: Variable gvkey already exists on file WORK.D_FR_00.
+WARNING: Variable fyear already exists on file WORK.D_FR_00.
+NOTE: Table D_FR_00 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=D_FR_00
+
+NOTE: PROC PRINT completed: 6 observations printed, 11 variables
+NOTE: PROC DATASETS library=WORK
+
+NOTE: Deleting A_FR_01 (memtype=DATA).
+NOTE: Deleting A_FR_04 (memtype=DATA).
+NOTE: Deleting A_FR_02_LAG02 (memtype=DATA).
+NOTE: Deleting A_FR_02_LAG01 (memtype=DATA).
+NOTE: Deleting A_FR_04_LAG01 (memtype=DATA).
+NOTE: Deleting A_FR_05 (memtype=DATA).
+NOTE: Deleting A_FR_03 (memtype=DATA).
+NOTE: Deleting A_FR_02 (memtype=DATA).
+NOTE: Deleting A_FR_04_LAG02 (memtype=DATA).
+NOTE: Deleting B_FR_01 (memtype=DATA).
+NOTE: Deleting C_FR_02 (memtype=DATA).
+NOTE: Deleting C_FR_01 (memtype=DATA).
+NOTE: 12 dataset(s) deleted.
